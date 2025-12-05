@@ -1,0 +1,24 @@
+{
+  "organizationOptions": ["All Organization", "North Division", "West Division"],
+  "selectedOrganization": "All Organization",
+  "period": {
+    "rangeLabel": "1W",
+    "month": "October",
+    "year": 2023
+  },
+  "attendance": {
+    "onDuty": { "label": "Today On Duty", "current": 14, "total": 20 },
+    "attendanceRate": {
+      "label": "Today Attendance",
+      "percent": 85.71,
+      "attended": 12,
+      "onDuty": 14
+    }
+  },
+  "stats": [
+    { "label": "Today Feed / Activity", "value": 0, "unit": "OF 0 PERSON" },
+    { "label": "Today Patrol", "value": 2, "unit": "Person" },
+    { "label": "Today Non Schedule", "value": 0, "unit": "Person" },
+    { "label": "Today Non Geofence", "value": 0, "unit": "Person" }
+  ]
+}

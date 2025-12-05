@@ -1,0 +1,22 @@
+{
+  "daily": [
+    { "day": "01 Oct", "attend": 35, "unAttend": 10, "nonSchedule": 20, "accAttend": 35, "accUnAttend": 10, "accNonSchedule": 20 },
+    { "day": "02 Oct", "attend": 42, "unAttend": 9, "nonSchedule": 22, "accAttend": 77, "accUnAttend": 19, "accNonSchedule": 42 },
+    { "day": "03 Oct", "attend": 55, "unAttend": 8, "nonSchedule": 24, "accAttend": 132, "accUnAttend": 27, "accNonSchedule": 66 },
+    { "day": "04 Oct", "attend": 62, "unAttend": 7, "nonSchedule": 25, "accAttend": 194, "accUnAttend": 34, "accNonSchedule": 91 },
+    { "day": "05 Oct", "attend": 68, "unAttend": 6, "nonSchedule": 26, "accAttend": 262, "accUnAttend": 40, "accNonSchedule": 117 },
+    { "day": "06 Oct", "attend": 70, "unAttend": 5, "nonSchedule": 27, "accAttend": 332, "accUnAttend": 45, "accNonSchedule": 144 },
+    { "day": "07 Oct", "attend": 75, "unAttend": 5, "nonSchedule": 28, "accAttend": 407, "accUnAttend": 50, "accNonSchedule": 172 },
+    { "day": "08 Oct", "attend": 80, "unAttend": 4, "nonSchedule": 29, "accAttend": 487, "accUnAttend": 54, "accNonSchedule": 201 },
+    { "day": "09 Oct", "attend": 82, "unAttend": 4, "nonSchedule": 30, "accAttend": 569, "accUnAttend": 58, "accNonSchedule": 231 },
+    { "day": "10 Oct", "attend": 85, "unAttend": 4, "nonSchedule": 32, "accAttend": 654, "accUnAttend": 62, "accNonSchedule": 263 }
+  ],
+  "perShift": [
+    { "shift": "00:00 - DRIVER NON PRIVET", "attend": 50, "nonSchedule": 18, "unAttend": 10, "lateCheckIn": 6, "totalAttend": 68, "totalUnattend": 16 },
+    { "shift": "01:00 - DRIVER PRIVET", "attend": 62, "nonSchedule": 14, "unAttend": 9, "lateCheckIn": 4, "totalAttend": 76, "totalUnattend": 13 },
+    { "shift": "02:00 - 04 PAGI", "attend": 58, "nonSchedule": 20, "unAttend": 8, "lateCheckIn": 5, "totalAttend": 78, "totalUnattend": 13 },
+    { "shift": "00:00 - SECURITY PAGI", "attend": 70, "nonSchedule": 16, "unAttend": 6, "lateCheckIn": 3, "totalAttend": 86, "totalUnattend": 9 },
+    { "shift": "02:00 - QE MIDDLE", "attend": 65, "nonSchedule": 18, "unAttend": 7, "lateCheckIn": 4, "totalAttend": 83, "totalUnattend": 11 },
+    { "shift": "00:00 - SECURITY MIDDLE", "attend": 72, "nonSchedule": 20, "unAttend": 8, "lateCheckIn": 5, "totalAttend": 92, "totalUnattend": 13 }
+  ]
+}
